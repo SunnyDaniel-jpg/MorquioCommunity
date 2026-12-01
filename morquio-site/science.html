@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Science | Morquio Community</title>
+<meta name="description" content="Learn about Morquio syndrome, find recommended specialists, and browse research.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html" aria-label="Morquio Community, home">
+      <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#1E3A5F"/><circle cx="14" cy="17" r="4.200" fill="#F3E7D0"/><circle cx="26" cy="17" r="4.200" fill="#F3E7D0"/><path d="M8.500 29c.8-4 3.200-6.200 5.500-6.200 2 0 3.200 1 6 1s4-1 6-1c2.300 0 4.700 2.200 5.500 6.200" fill="none" stroke="#6FC1BC" stroke-width="2.600" stroke-linecap="round"/></svg>
+      <span>Morquio Community</span>
+    </a>
+    <div class="header-cta">
+      <div class="nav-panel" id="nav-panel">
+        <nav class="nav" aria-label="Main">
+        <a class="link" href="index.html">Home</a>
+        <a class="link" href="about.html">About Us</a>
+        <a class="link" href="events.html">Events</a>
+        <a class="link" href="science.html" aria-current="page">Science</a>
+        <a class="link" href="contact.html">Contact Us</a>
+        </nav>
+        <a class="btn btn-primary btn-mobile" href="events.html#upcoming">Join Next Event</a>
+      </div>
+      <a class="btn btn-primary btn-desktop" href="events.html#upcoming">Join Next Event</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-panel">Menu</button>
+    </div>
+  </div>
+</header>
+<main id="main">
+
+<section class="page-hero">
+  <div class="wrap">
+    <span class="eyebrow">Science</span>
+    <h1>Education, specialists, and research</h1>
+    <p class="lead">Trustworthy information about Morquio syndrome, written for families and for adults living with it.</p>
+  </div>
+</section>
+
+<section class="section" style="padding-top:2rem">
+  <div class="wrap">
+    <div class="tabs" role="tablist" aria-label="Science sections">
+      <button class="tab" role="tab" id="tab-what" aria-controls="panel-what" aria-selected="true" data-hash="what-is-morquio">What is Morquio?</button>
+      <button class="tab" role="tab" id="tab-doctors" aria-controls="panel-doctors" aria-selected="false" tabindex="-1" data-hash="doctors">Recommended Doctors &amp; Specialists</button>
+      <button class="tab" role="tab" id="tab-research" aria-controls="panel-research" aria-selected="false" tabindex="-1" data-hash="research">Science Papers &amp; Research</button>
+    </div>
+
+    <div class="panel" role="tabpanel" id="panel-what" aria-labelledby="tab-what" tabindex="0">
+      <div style="max-width:52rem">
+        <h2>What is Morquio syndrome?</h2>
+        <p>Morquio syndrome, also called mucopolysaccharidosis type IV (MPS IV), is a rare inherited condition. The body is missing an enzyme it needs to break down certain long sugar chains. These materials build up in cells over time, especially affecting bone, cartilage, and connective tissue.</p>
+        <div class="grid grid-2" style="margin:1.5rem 0">
+          <div class="card"><h3>MPS IV A</h3><p>Caused by changes in the <strong>GALNS</strong> gene, which makes the enzyme N-acetylgalactosamine-6-sulfatase.</p></div>
+          <div class="card"><h3>MPS IV B</h3><p>Caused by changes in the <strong>GLB1</strong> gene, which makes the enzyme beta-galactosidase. Many people with MPS IV B have a milder course.</p></div>
+        </div>
+        <h3>Common symptoms</h3>
+        <ul class="check-list">
+          <li>Short stature and changes in how the bones and joints grow</li>
+          <li>Instability or narrowing of the upper neck (cervical spine), which needs regular monitoring</li>
+          <li>Knock knees, joint looseness, and changes in the chest and spine</li>
+          <li>Clouding of the cornea, hearing loss, and dental differences</li>
+          <li>Heart valve changes and breathing or sleep difficulties</li>
+          <li>Typically normal intelligence</li>
+        </ul>
+        <h3>Daily care considerations</h3>
+        <ul class="check-list">
+          <li>Care by a team: genetics, orthopedics, cardiology, pulmonology, ENT, eye care, and anesthesia</li>
+          <li>Regular spine and neck checks, and extra care around anesthesia and sedation</li>
+          <li>Planning for mobility, energy, and pain management</li>
+          <li>Treatment options differ by type and age, so talk with a specialist about what applies to you</li>
+        </ul>
+        <div class="notice">This page is educational and does not replace medical advice. Please talk with your care team about your own situation.</div>
+      </div>
+    </div>
+
+    <div class="panel" role="tabpanel" id="panel-doctors" aria-labelledby="tab-doctors" tabindex="0" hidden>
+      <h2>Recommended doctors and specialists</h2>
+      <p class="lead">Physicians, geneticists, and treatment centers recommended by our community.</p>
+      <div class="notice"><strong>Sample entries.</strong> Replace these with the recommendations your community has gathered. Add a new block for each one.</div>
+      <div data-filter-root>
+        <div class="filters">
+          <div><label for="doc-search">Search</label><input type="search" id="doc-search" data-search placeholder="Name, hospital, or city"></div>
+          <div><label for="doc-spec">Specialty</label><select id="doc-spec" data-filter="specialty"><option value="">All specialties</option>
+<option value="Cardiologist">Cardiologist</option>
+<option value="Geneticist">Geneticist</option>
+<option value="Orthopedic surgeon">Orthopedic surgeon</option>
+<option value="Treatment center">Treatment center</option>
+          </select></div>
+        </div>
+        <p class="result-count" data-count aria-live="polite"></p>
+        <div class="grid grid-2">
+        <article class="card entry" data-item data-specialty="Geneticist">
+          <div class="tags"><span class="tag">Geneticist</span><span class="tag amber">Sample entry</span></div>
+          <h3>Doctor Name, MD</h3>
+          <p class="meta">Metabolic and genetic care</p>
+          <dl><dt>Hospital / clinic</dt><dd>Hospital or clinic name</dd><dt>Location</dt><dd>City, State</dd></dl>
+        </article>
+        <article class="card entry" data-item data-specialty="Orthopedic surgeon">
+          <div class="tags"><span class="tag">Orthopedic surgeon</span><span class="tag amber">Sample entry</span></div>
+          <h3>Doctor Name, MD</h3>
+          <p class="meta">Spine and skeletal care</p>
+          <dl><dt>Hospital / clinic</dt><dd>Hospital or clinic name</dd><dt>Location</dt><dd>City, State</dd></dl>
+        </article>
+        <article class="card entry" data-item data-specialty="Cardiologist">
+          <div class="tags"><span class="tag">Cardiologist</span><span class="tag amber">Sample entry</span></div>
+          <h3>Doctor Name, MD</h3>
+          <p class="meta">Heart valve monitoring</p>
+          <dl><dt>Hospital / clinic</dt><dd>Hospital or clinic name</dd><dt>Location</dt><dd>City, State</dd></dl>
+        </article>
+        <article class="card entry" data-item data-specialty="Treatment center">
+          <div class="tags"><span class="tag">Treatment center</span><span class="tag amber">Sample entry</span></div>
+          <h3>Treatment Center Name</h3>
+          <p class="meta">Multidisciplinary MPS clinic</p>
+          <dl><dt>Hospital / clinic</dt><dd>Hospital or clinic name</dd><dt>Location</dt><dd>City, Country</dd></dl>
+        </article>
+        </div>
+        <p class="empty">No matches. Try a different search or specialty.</p>
+      </div>
+    </div>
+
+    <div class="panel" role="tabpanel" id="panel-research" aria-labelledby="tab-research" tabindex="0" hidden>
+      <h2>Science papers and research</h2>
+      <p class="lead">Published studies, clinical trials, and review papers on Morquio syndrome.</p>
+      <div class="notice"><strong>Sample entries.</strong> Replace these with real papers and add each paper's link to its "Read Paper" button.</div>
+      <div data-filter-root>
+        <div class="filters">
+          <div><label for="paper-search">Search</label><input type="search" id="paper-search" data-search placeholder="Title or keyword"></div>
+          <div><label for="paper-year">Year</label><select id="paper-year" data-filter="year"><option value="">All years</option>
+<option value="2022">2022</option>
+<option value="2020">2020</option>
+<option value="2018">2018</option>
+          </select></div>
+          <div><label for="paper-type">Type</label><select id="paper-type" data-filter="type"><option value="">All types</option>
+<option value="Clinical trial">Clinical trial</option>
+<option value="Review">Review</option>
+<option value="Study">Study</option>
+          </select></div>
+        </div>
+        <p class="result-count" data-count aria-live="polite"></p>
+        <div class="grid">
+        <article class="card entry" data-item data-year="2020" data-type="Study">
+          <div class="tags"><span class="tag navy">Study</span><span class="tag">2020</span><span class="tag amber">Sample entry</span></div>
+          <h3>Add the title of a published study</h3>
+          <p>Add a two or three sentence plain-language summary of what the researchers found and why it matters.</p>
+          <a class="btn btn-secondary" href="#" aria-label="Read paper: Add the title of a published study">Read Paper</a>
+        </article>
+        <article class="card entry" data-item data-year="2018" data-type="Clinical trial">
+          <div class="tags"><span class="tag navy">Clinical trial</span><span class="tag">2018</span><span class="tag amber">Sample entry</span></div>
+          <h3>Add the title of a clinical trial</h3>
+          <p>Add a two or three sentence plain-language summary of the trial design and its results.</p>
+          <a class="btn btn-secondary" href="#" aria-label="Read paper: Add the title of a clinical trial">Read Paper</a>
+        </article>
+        <article class="card entry" data-item data-year="2022" data-type="Review">
+          <div class="tags"><span class="tag navy">Review</span><span class="tag">2022</span><span class="tag amber">Sample entry</span></div>
+          <h3>Add the title of a review paper</h3>
+          <p>Add a two or three sentence plain-language summary of what this review covers.</p>
+          <a class="btn btn-secondary" href="#" aria-label="Read paper: Add the title of a review paper">Read Paper</a>
+        </article>
+        </div>
+        <p class="empty">No matches. Try a different search or filter.</p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h2>Morquio Community</h2>
+        <p>Morquio Community is a 501(c)(3) nonprofit organization recognized as tax-exempt by the IRS. Donations may be tax-deductible to the extent allowed by law.</p>
+        <p>EIN: <strong>[Add your EIN]</strong></p>
+      </div>
+      <div>
+        <h2>Explore</h2>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="science.html">Science</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Get in touch</h2>
+        <p><a href="mailto:morquiocommunity@gmail.com">morquiocommunity@gmail.com</a></p>
+        <div class="social">
+          <a href="https://www.facebook.com/" aria-label="Morquio Community on Facebook (add your page link)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.5H16l.5-3h-3V8.6c0-.9.3-1.6 1.6-1.6h1.5V4.3C16.3 4.2 15.4 4 14.4 4 12.2 4 10.5 5.400 10.500 8v2.500H8v3h2.500V21h3z"/></svg></a>
+          <a href="https://www.instagram.com/" aria-label="Morquio Community on Instagram (add your page link)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4.5"/><circle cx="12" cy="12" r="3.6"/><circle cx="16.8" cy="7.2" r=".8" fill="currentColor"/></svg></a>
+          <a href="https://www.youtube.com/" aria-label="Morquio Community on YouTube (add your channel link)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.600 7.200a2.500 2.500 0 0 0-1.800-1.800C18.200 5 12 5 12 5s-6.200 0-7.800.4A2.500 2.500 0 0 0 2.400 7.200C2 8.800 2 12 2 12s0 3.200.4 4.800a2.500 2.500 0 0 0 1.800 1.800C5.800 19 12 19 12 19s6.200 0 7.800-.4a2.500 2.500 0 0 0 1.800-1.800c.4-1.600.4-4.800.4-4.800s0-3.200-.4-4.800zM10 15V9l5.200 3L10 15z"/></svg></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">&copy; <span id="year">2026</span> Morquio Community. All rights reserved. This site shares community and educational information and is not a substitute for medical advice.</div>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
