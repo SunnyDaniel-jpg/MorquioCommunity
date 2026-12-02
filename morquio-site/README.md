@@ -3,7 +3,7 @@
 Plain HTML, CSS and JavaScript. No build step, no account, no monthly fee.
 
 ## Preview on your computer
-Unzip, then double-click `index.html`.
+Unzip, then double-click `index.html`. 
 
 ## Put it online for free
 Any of these host static sites at no cost. Drag the unzipped folder in:
